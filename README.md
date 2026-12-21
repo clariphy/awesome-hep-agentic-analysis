@@ -89,6 +89,7 @@ Model Context Protocol servers that expose HEP data, compute, or software infras
 - [ATLAS OpenSearch MCP](https://gitlab.cern.ch/atlas-search/mcp) - MCP server for federated search across ATLAS's collaboration documentation (ATLAS)
 - [Bamboo MCP](https://github.com/BNLNPPS/bamboo-mcp) - Plugin-based MCP runtime for AI-assisted PanDA/ATLAS, ePIC/EIC, and CGSim workflows (ATLAS · EIC)
 - [HTCondor MCP](https://github.com/bbockelm/golang-htcondor) - Go HTCondor client library with a bundled MCP server for submitting and querying batch jobs
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Rucio MCP](https://github.com/kratsg/rucio-mcp) - MCP server wrapping the Rucio client for dataset discovery and replica management
 - [Rucio MCP (UChicago-hosted)](https://rucio-mcp.af.uchicago.edu/) - Live hosted Rucio MCP endpoint - connect directly, nothing to deploy (hosted · ATLAS · CMS · DUNE · ESCAPE)
 - [ServiceX MCP](https://github.com/maniaclab/servicex-mcp) - MCP server wrapping the ServiceX client for on-demand ATLAS/CMS data delivery (ATLAS · CMS)
